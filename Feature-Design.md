@@ -9,7 +9,8 @@ Visual features
 
 Audio features
 
-* live volume supervision
-* alarm 
+* alarm
 * auto alarm level
 * snooze alarms
+* auto audio forward (on/off)
+* countdown for aaf
